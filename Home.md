@@ -1,0 +1,1 @@
+RemoteCabinClimateMonitor wiki!
